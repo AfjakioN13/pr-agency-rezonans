@@ -1,0 +1,4 @@
+pr-agency/data/users.*
+pr-agency/data/messages.*
+.env
+*.log
