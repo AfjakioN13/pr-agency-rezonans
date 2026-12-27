@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<!-- Статическая HTML-копия страницы «account.php» учебного сайта PR-агентства «Резонанс».
+     Основная версия проекта работает на PHP: pr-agency/account.php. Копия создана для файлов формата *.html. -->
+
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Личный кабинет — PR-агентство «Резонанс»</title>
+    <meta name="description" content="Поиск по материалам сайта PR-агентства «Резонанс»: услуги, кейсы, статьи блога и новости.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234c3df5'/%3E%3Ctext x='16' y='23' font-size='18' font-weight='700' text-anchor='middle' fill='white' font-family='Arial'%3EР%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    </head>
+<body class="theme-std">
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+
+<header class="site-header">
+    <div class="topbar">
+        <div class="container topbar__inner">
+            <span class="topbar__item">+7 (495) 120-45-67</span>
+            <span class="topbar__item">hello@rezonans-agency.ru</span>
+            <span class="topbar__spacer"></span>
+            <a class="theme-toggle" href="theme.php?to=blind&amp;back=account.php"
+               title="Версия сайта для слабовидящих по ГОСТ Р 52872-2012">
+                Версия для слабовидящих            </a>
+        </div>
+    </div>
+
+    <div class="container header__inner">
+        <a class="logo" href="index.html" aria-label="PR-агентство Резонанс — на главную">
+            <span class="logo__mark" aria-hidden="true">Р</span>
+            <span class="logo__text"><strong>Резонанс</strong><small>PR-агентство полного цикла</small></span>
+        </a>
+
+        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-burger>
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav" aria-label="Главное меню" data-nav>
+            <a href="index.html">Главная</a>
+            <a href="about.html">О агентстве</a>
+            <a href="services.html">Услуги</a>
+            <a href="cases.html">Кейсы</a>
+            <a href="blog.html">Блог</a>
+            <a href="news.html">Новости</a>
+            <a href="contacts.html">Контакты</a>
+            <a href="search.html" class="nav__search" title="Поиск по сайту" aria-label="Поиск по сайту">Поиск</a>
+            <a class="btn btn--small" href="account.html">Личный кабинет</a>
+        </nav>
+    </div>
+</header>
+
+
+<main id="main">
+<section class="page-head">
+    <div class="container">
+        <div class="breadcrumbs"><a href="index.html">Главная</a> / Личный кабинет</div>
+        <h1>Личный кабинет</h1>
+        <p>Единая точка входа для клиентов и сотрудников агентства: профиль, обмен сообщениями, управление пользователями.</p>
+    </div>
+</section>
+
+<section style="padding-top:40px">
+    <div class="container">
+                    <div class="auth-wrap">
+                <div class="auth-card">
+                    <h2>Вход</h2>
+                    <p>Войдите, чтобы отправлять сообщения сотрудникам, отслеживать ответы и видеть статусы обращений.</p>
+                    <form class="form" method="post" action="account.php">
+                                                <input type="hidden" name="action" value="login">
+                        <div class="field">
+                            <label for="login">Логин</label>
+                            <input id="login" name="login" type="text" autocomplete="username" required>
+                        </div>
+                        <div class="field">
+                            <label for="password">Пароль</label>
+                            <input id="password" name="password" type="password" autocomplete="current-password" required>
+                        </div>
+                        <button class="btn btn--accent" type="submit">Войти</button>
+                    </form>
+                    
+                </div>
+                <div class="auth-card">
+                    <h2>Регистрация</h2>
+                    <p>Самостоятельное создание учётной записи клиента. Логин — латиница, цифры, дефис и подчёркивание.</p>
+                    <form class="form" method="post" action="account.php">
+                                                <input type="hidden" name="action" value="register">
+                        <div class="form-row">
+                            <div class="field">
+                                <label for="reg-login">Логин</label>
+                                <input id="reg-login" name="login" type="text" required>
+                            </div>
+                            <div class="field">
+                                <label for="reg-name">Имя и фамилия</label>
+                                <input id="reg-name" name="name" type="text" required>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="reg-email">Электронная почта</label>
+                            <input id="reg-email" name="email" type="email" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="field">
+                                <label for="reg-password">Пароль (от 8 символов)</label>
+                                <input id="reg-password" name="password" type="password" minlength="8" required>
+                            </div>
+                            <div class="field">
+                                <label for="reg-password2">Повторите пароль</label>
+                                <input id="reg-password2" name="password2" type="password" minlength="8" required>
+                            </div>
+                        </div>
+                        <button class="btn" type="submit">Зарегистрироваться</button>
+                    </form>
+                </div>
+            </div>
+            </div>
+</section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer__grid">
+        <div class="footer__col">
+            <a class="logo logo--footer" href="index.html">
+                <span class="logo__mark" aria-hidden="true">Р</span>
+                <span class="logo__text"><strong>Резонанс</strong><small>PR-агентство полного цикла</small></span>
+            </a>
+            <p class="footer__about">Стратегические коммуникации, медиа-рилейшнз, digital-реклама и брендинг для компаний, которые хотят слышать и слышать правильно.</p>
+        </div>
+        <div class="footer__col">
+            <h4>Разделы</h4>
+            <ul>
+                <li><a href="about.html">О агентстве</a></li>
+                <li><a href="services.html">Услуги</a></li>
+                <li><a href="cases.html">Кейсы</a></li>
+                <li><a href="blog.html">Блог</a></li>
+                <li><a href="news.html">Новости</a></li>
+            </ul>
+        </div>
+        <div class="footer__col">
+            <h4>Клиентам</h4>
+            <ul>
+                <li><a href="contacts.html">Контакты и форма связи</a></li>
+                <li><a href="search.html">Поиск по сайту</a></li>
+                <li><a href="account.html">Личный кабинет</a></li>
+                <li><a href="sitemap.html">Карта сайта</a></li>
+                <li><a href="theme.php?to=blind&amp;back=account.php">Версия для слабовидящих</a></li>
+            </ul>
+        </div>
+        <div class="footer__col">
+            <h4>Контакты</h4>
+            <ul class="footer__contacts">
+                <li><a href="tel:+74951204567">+7 (495) 120-45-67</a></li>
+                <li><a href="mailto:hello@rezonans-agency.ru">hello@rezonans-agency.ru</a></li>
+                <li>101000, г. Москва, ул. Мясницкая, д. 24/7, офис 312</li>
+                <li>Пн–Пт с 10:00 до 19:00</li>
+            </ul>
+        </div>
+    </div>
+    <div class="container footer__bottom">
+        <span>© 2026 PR-агентство «Резонанс». Учебный проект по производственной (эксплуатационной) практике.</span>
+        <a href="sitemap.html">Карта сайта</a>
+    </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
