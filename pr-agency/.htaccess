@@ -1,0 +1,15 @@
+# PR-агентство «Резонанс» — конфигурация Apache (XAMPP)
+Options -Indexes
+DirectoryIndex index.php index.html
+
+# Запрос несуществующей страницы → 404.php
+ErrorDocument 404 /pr-agency/404.php
+ErrorDocument 403 /pr-agency/404.php
+
+# Закрываем служебные файлы от прямого доступа
+<FilesMatch "\.(json|sql|md)$">
+    Require all denied
+</FilesMatch>
+
+# Кодировка по умолчанию
+AddDefaultCharset UTF-8
