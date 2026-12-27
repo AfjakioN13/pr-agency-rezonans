@@ -1,0 +1,135 @@
+/* ==========================================================================
+   Версия сайта для слабовидящих — ГОСТ Р 52872-2012.
+   Принципы: максимальный контраст (чёрный текст на белом фоне),
+   увеличенный кегль и межстрочный интервал, отказ от декоративных фонов
+   и изображений, подчёркнутые ссылки, крупные элементы управления.
+   ========================================================================== */
+
+body.theme-blind {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-family: Arial, "Segoe UI", sans-serif !important;
+    font-size: 22px !important;
+    line-height: 1.8 !important;
+    letter-spacing: 0.01em;
+}
+
+.theme-blind * {
+    background-image: none !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    animation: none !important;
+    transition: none !important;
+}
+
+.theme-blind .site-header,
+.theme-blind .topbar,
+.theme-blind .site-footer,
+.theme-blind .hero,
+.theme-blind .page-head,
+.theme-blind .card,
+.theme-blind .prose,
+.theme-blind .panel,
+.theme-blind .sidebar__box,
+.theme-blind .account-nav,
+.theme-blind .sitemap-col,
+.theme-blind .auth-card,
+.theme-blind .cta,
+.theme-blind .demo-notes,
+.theme-blind .alert {
+    background: #ffffff !important;
+    color: #000000 !important;
+    border: 2px solid #000000 !important;
+    border-radius: 0 !important;
+}
+
+.theme-blind h1, .theme-blind h2, .theme-blind h3, .theme-blind h4,
+.theme-blind .slide h1, .theme-blind .page-head h1, .theme-blind .cta h2 {
+    color: #000000 !important;
+}
+
+.theme-blind h1 { font-size: 40px !important; }
+.theme-blind h2 { font-size: 32px !important; }
+.theme-blind h3 { font-size: 26px !important; }
+
+.theme-blind p, .theme-blind li, .theme-blind .slide p, .theme-blind .page-head p,
+.theme-blind .lead, .theme-blind .card p, .theme-blind .cta p,
+.theme-blind .footer__about, .theme-blind .topbar__item, .theme-blind .footer__bottom,
+.theme-blind .card__meta, .theme-blind .news-item time, .theme-blind .kv dt,
+.theme-blind .field label, .theme-blind .field__hint {
+    color: #000000 !important;
+    font-size: inherit !important;
+}
+
+.theme-blind a, .theme-blind .nav a, .theme-blind .footer__col a, .theme-blind .card h3 a,
+.theme-blind .footer__bottom a, .theme-blind .breadcrumbs a, .theme-blind .sidebar__list a {
+    color: #0000ee !important;
+    text-decoration: underline !important;
+    font-size: inherit !important;
+}
+
+.theme-blind a:visited { color: #551a8b !important; }
+.theme-blind a:focus-visible, .theme-blind button:focus-visible,
+.theme-blind input:focus, .theme-blind select:focus, .theme-blind textarea:focus {
+    outline: 4px solid #000000 !important;
+    outline-offset: 2px;
+}
+
+.theme-blind .nav { flex-direction: column; align-items: stretch; }
+.theme-blind .nav a, .theme-blind .topbar__inner a {
+    display: block; border-bottom: 1px solid #000; padding: 10px 8px; border-radius: 0;
+}
+
+.theme-blind .btn, .theme-blind .theme-toggle {
+    background: #000000 !important;
+    color: #ffffff !important;
+    border-radius: 0 !important;
+    font-size: 20px !important;
+    padding: 14px 22px !important;
+    border: 2px solid #000 !important;
+}
+.theme-blind .btn:hover, .theme-blind .theme-toggle:hover {
+    background: #ffffff !important; color: #000000 !important;
+}
+
+.theme-blind .topbar { background: #000 !important; }
+.theme-blind .topbar, .theme-blind .topbar__item { color: #fff !important; }
+.theme-blind .topbar .theme-toggle { background: #fff !important; color: #000 !important; }
+
+.theme-blind .logo__mark {
+    background: #000 !important; color: #fff !important; border-radius: 0 !important;
+}
+.theme-blind .logo__text strong, .theme-blind .logo__text small { color: #000000 !important; font-size: inherit !important; }
+
+.theme-blind .slide { display: block !important; padding: 24px 0 !important; border-bottom: 2px solid #000; }
+.theme-blind .slider { min-height: 0 !important; }
+.theme-blind .slider__dots { display: none !important; }
+.theme-blind .slide__tag, .theme-blind .card__tag, .theme-blind .eyebrow, .theme-blind .badge,
+.theme-blind .card__icon {
+    background: #000 !important; color: #fff !important; border-radius: 0 !important; font-size: 0.8em !important;
+}
+
+.theme-blind .field input, .theme-blind .field select, .theme-blind .field textarea,
+.theme-blind .search-hero input {
+    background: #fff !important; color: #000 !important; border: 2px solid #000 !important;
+    border-radius: 0 !important; font-size: 22px !important;
+}
+
+.theme-blind .grid, .theme-blind .footer__grid, .theme-blind .sitemap-grid { gap: 16px !important; }
+.theme-blind .hero__stat strong, .theme-blind .card__metric strong { color: #000 !important; }
+
+.theme-blind .burger span { background: #000 !important; height: 3px; }
+
+.theme-blind .footer__col h4, .theme-blind .footer__col a,
+.theme-blind .footer__about, .theme-blind .footer__bottom, .theme-blind .footer__bottom a { color: #000 !important; }
+
+.theme-blind .error-code {
+    background: none !important; -webkit-background-clip: border-box !important;
+    background-clip: border-box !important; color: #000000 !important;
+}
+
+.theme-blind .cta { background: #fff !important; }
+
+/* Кнопки увеличения шрифта в панели спецвозможностей */
+.a11y-tools { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.a11y-tools button { font: 700 18px/1 Arial, sans-serif; padding: 8px 14px; border: 2px solid #000; background: #fff; color: #000; cursor: pointer; }
